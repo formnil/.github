@@ -1,7 +1,10 @@
-![Formnil — Make your Mac feel like yours.](https://raw.githubusercontent.com/formnil/.github/main/profile/formnil.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/formnil/.github/main/profile/formnil-dark.png">
+  <img alt="Formnil — Giving form to the invisible." src="https://raw.githubusercontent.com/formnil/.github/main/profile/formnil.png" width="100%">
+</picture>
 
-We’re an independent studio building native Mac apps. We focus on the parts of your Mac you use every day, from the desktop to the menu bar.
+**Formnil is an independent studio building native apps for Mac.**
 
-### The Third Plane
+We explore the relationship between hardware and software, making the invisible parts of your Mac easier to understand.
 
-The space between the two curved planes in our [mark](https://github.com/formnil/.github/blob/main/profile/mark.svg) forms a third, identical plane. Follow its outline in the drawing above.
+Here we share the tools, libraries and experiments behind our work.

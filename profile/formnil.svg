@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Formnil. Make your Mac feel like yours.">
+  <rect width="1200" height="390" fill="#f7f7f4"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" fill="#151619">
+    <path transform="translate(66 60) scale(.38)" fill="#e64b20" d="M32 32A32 32 0 0 1 64 0H96A32 32 0 0 1 64 32Z M0 32H32A32 32 0 0 1 0 64Z M64 64A32 32 0 0 1 32 96H0A32 32 0 0 1 32 64Z M96 64H64A32 32 0 0 1 96 32Z"/>
+    <text x="114" y="89" font-size="30" letter-spacing="-1.5">FORMNIL</text>
+    <g font-size="82" letter-spacing="-4">
+      <text x="62" y="219">Make your Mac</text>
+      <text x="62" y="304">feel like yours<tspan fill="#e64b20">.</tspan></text>
+    </g>
+  </g>
+  <g transform="translate(800 51) scale(3)">
+    <g stroke="#c7c8c5" stroke-width=".32" fill="none">
+      <path d="M-40 0H134 M-40 32H134 M-40 64H134 M-40 96H134 M0 -18V114 M32 -18V114 M64 -18V114 M96 -18V114"/>
+      <circle cx="32" cy="32" r="32"/>
+      <circle cx="64" cy="64" r="32"/>
+      <circle cx="64" cy="32" r="32"/>
+      <circle cx="32" cy="64" r="32"/>
+    </g>
+    <path fill="#e64b20" d="M32 32A32 32 0 0 1 64 0H96A32 32 0 0 1 64 32Z M0 32H32A32 32 0 0 1 0 64Z M64 64A32 32 0 0 1 32 96H0A32 32 0 0 1 32 64Z M96 64H64A32 32 0 0 1 96 32Z"/>
+  </g>
+</svg>

@@ -9,9 +9,19 @@
     </g>
   </defs>
   <rect width="1200" height="410" fill="#f7f7f4"/>
+  <!-- 10D wordmark, 588 × 100. The Interval is the O. -->
+  <g id="wordmark" transform="translate(66 53) scale(.42)">
+    <g fill="#151619" fill-rule="evenodd">
+      <path transform="translate(0)" fill="#151619" d="M0 100V0H90A20 20 0 0 1 70 20H21V39H55V59H21V100Z"/>
+      <path transform="translate(61) scale(1.0416666666666667)" fill="#e64b20" d="M32 32A32 32 0 0 1 64 0H96A32 32 0 0 1 64 32Z M0 32H32A32 32 0 0 1 0 64Z M64 64A32 32 0 0 1 32 96H0A32 32 0 0 1 32 64Z M96 64H64A32 32 0 0 1 96 32Z"/>
+      <path transform="translate(168)" fill="#151619" d="M0 0H54Q89 0 89 31Q89 60 60 64L93 100H65L33 64H21V100H0ZM21 20V45H53Q68 45 68 32Q68 20 53 20Z"/>
+      <path transform="translate(268)" fill="#151619" d="M0 100V0H21L57 55 93 0H114V100H93V36L57 90 21 36V100Z"/>
+      <path transform="translate(393)" d="M0 100V0H10L81 85V0H90V100H80L9 15V100Z"/>
+      <path transform="translate(499)" d="M0 0H8V100H0Z"/>
+      <path transform="translate(524)" d="M0 0H7V93H64Q62 100 50 100H0Z"/>
+    </g>
+  </g>
   <g font-family="Helvetica Neue,Helvetica,Arial,sans-serif" fill="#151619" font-weight="700">
-    <use xlink:href="#interval" transform="translate(66 55) scale(.38)" fill="#e64b20"/>
-    <text x="114" y="84" font-size="30" letter-spacing="-1.5">FORMNIL</text>
     <g font-size="85" letter-spacing="-4.6">
       <text x="62" y="229">Giving form</text>
       <text x="62" y="315">to the invisible<tspan fill="#e64b20">.</tspan></text>
